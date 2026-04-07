@@ -1,0 +1,1498 @@
+*{
+    box-sizing: border-box;
+}
+
+
+h1,
+h2,
+h3{
+    font-weight: 100;
+}
+
+html,
+body{
+    background-color: black;
+}
+
+
+a{
+    text-decoration: none;
+}
+
+::-webkit-scrollbar{
+    width: 0px;
+}
+
+/* navbar */
+
+.navbar{
+    z-index: 100;
+    position: sticky;
+    top: 0;
+    padding: 0px 0px;
+    margin: 0;
+    height: 70px;
+    border-bottom: rgba(255, 255, 255, 0.2) solid 1px;
+    box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.4);
+}
+
+
+.navbar ul{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: block;
+    -webkit-text-stroke: black 1px;
+}
+
+.navbar ul li{
+    transition: .3s ease;
+}
+
+.navbar ul li a{
+    font-size: 30px;
+    color: white;
+    text-align: center;
+    padding: 0px 50px;
+    margin: 0;
+    text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 500;
+    line-height: 70px;
+}
+
+.navbar ul li:hover{
+    transform: scale(1.15);
+}
+
+li a .dropbutton{
+    display: inline-block;
+    color: white;
+    text-align: center;
+    padding: 7px 16px;
+    text-decoration: none;
+}
+
+.dropcontent{
+    display: none;
+    position: absolute;
+    box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.4);
+    z-index: 1;
+    float: right;
+    border: rgba(255, 255, 255, 0.2) solid 1px;
+}
+
+.navbar ul li .dropcontent a{
+    color: white;
+    padding: 0px 10px;
+    text-decoration: none;
+    display: block;
+    text-align: right;
+    font-family: "Space Mono";
+    font-size: 25px;
+    line-height: 50px;
+}
+
+.dropcontent a:hover{
+    background-color: #ffffff;
+}
+
+.dropdown:hover .dropcontent{
+    display: block;
+}
+
+#logo{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 500;
+    font-size: 50px;
+    letter-spacing: 15px;
+}
+
+/* Hero Image */
+
+.heroimage{
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.9)), url("Images/Garnet.png");
+    height: 100vh;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+    filter: blur(10px);
+    -webkit-filter: blur(10px);
+}
+
+.herotext{
+    line-height: 25px;
+    text-align: center;
+    position: absolute;
+    top: 35%;
+    left: 25%;
+    transform: translate(-50%, -50%);
+    color:aliceblue;
+    font-family: "Space Mono", sans-serif, "Times New Roman";
+}
+
+.herotext h1{
+    font-family: "Space Mono", sans-serif;
+    font-size: 750%;
+    font-weight: 900;
+    text-align: left;
+    padding: 0px;
+    transition: .4s ease;
+    height: 50px;
+    letter-spacing: 40px;
+}
+
+#barnes{
+    text-decoration: underline;
+    text-decoration-thickness: 7px;
+    text-underline-offset: 25px;
+}
+
+
+
+.herotext p{
+    font-size: 200%;
+    font-weight: 400;
+    text-align: left;
+    font-family: "Space Mono", serif;
+    transition: .4s ease;
+    height: 35px;
+    width: 100%;
+    text-indent: 50px;
+    letter-spacing: 25px;
+}
+
+/* Code for navigation image */
+
+.navigationimage{
+    background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url("Images/stars.jpg");
+    height: 100vh;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+    position: relative;
+    filter: brightness(150%);
+    filter: blur(150%);
+}
+
+.navigationtext{
+    position: absolute;
+    background-image: linear-gradient(rgba(0, 0, 0, 0), rgba(0, 0, 0, 0));
+    top: 15%;
+    left: 50%;
+    height: 10%;
+    width: 100%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 50px;
+    letter-spacing: 50px;
+    padding: 0;
+    margin: 0;
+    line-height: 0px;
+}
+
+/* Code for prelude image */
+
+.prelude2{
+    background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url("Images/actual_stars.png");
+    height: 450vh;
+    width: 100%;
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+    filter: brightness(150%);
+}
+
+.titletext{
+    position: absolute;
+    background-image: linear-gradient(rgba(0, 0, 0, 0), rgba(0, 0, 0, 0));
+    top: 5%;
+    left: 50%;
+    height: 10%;
+    width: 100%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 50px;
+    letter-spacing: 50px;
+    padding: 0;
+    margin: 0;
+    line-height: 0px;
+}
+
+.prelude2text{
+    height: 100%;
+}
+
+/* Bubble 1 */
+
+.prelude2B1{
+    font-family: "Kite One", sans-serif;
+    font-style: normal;
+    font-weight: 100;
+    position: absolute;
+    color: white;
+    background-color: black;
+    border: solid white 2px;
+    border-radius: 1000px;
+    height: 50vh;
+    width: 50vh;
+    top: 20%;
+    left: 20%;
+    text-align: center;
+    letter-spacing: 3px;
+    transform: translate(-50%, -50%);
+}
+
+.prelude2B1 h1{
+    text-decoration-color: white;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 15px;
+    letter-spacing: 5px;
+}
+
+/* Bubble 2 */
+
+.prelude2B2{
+    font-family: "Kite One", sans-serif;
+    font-style: normal;
+    font-weight: 100;
+    position: absolute;
+    color: white;
+    background-color: black;
+    border: solid white 2px;
+    border-radius: 1000px;
+    height: 50vh;
+    width: 50vh;
+    top: 30%;
+    left: 80%;
+    text-align: center;
+    letter-spacing: 3px;
+    transform: translate(-50%, -50%);
+}
+
+.prelude2B2 h1{
+    text-decoration-color: white;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 15px;
+    letter-spacing: 5px;
+}
+
+/* Bubble 3 */
+
+.prelude2B3{
+    font-family: "Kite One", sans-serif;
+    font-style: normal;
+    font-weight: 100;
+    position: absolute;
+    color: white;
+    background-color: black;
+    border: solid white 2px;
+    border-radius: 1000px;
+    height: 50vh;
+    width: 50vh;
+    top: 50%;
+    left: 15%;
+    text-align: center;
+    letter-spacing: 3px;
+    transform: translate(-50%, -50%);
+}
+
+.prelude2B3 h1{
+    text-decoration-color: white;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 15px;
+    letter-spacing: 5px;
+}
+
+/* Bubble 4 */
+
+.prelude2B4{
+    font-family: "Kite One", sans-serif;
+    font-style: normal;
+    font-weight: 100;
+    position: absolute;
+    color: white;
+    background-color: black;
+    border: solid white 2px;
+    border-radius: 1000px;
+    height: 50vh;
+    width: 50vh;
+    top: 70%;
+    left: 75%;
+    text-align: center;
+    letter-spacing: 3px;
+    transform: translate(-50%, -50%);
+}
+
+.prelude2B4 h1{
+    text-decoration-color: white;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 15px;
+    letter-spacing: 5px;
+}
+
+/* Bubble 5 */
+
+.prelude2B5{
+    font-family: "Kite One", sans-serif;
+    font-style: normal;
+    font-weight: 100;
+    position: absolute;
+    color: white;
+    background-color: black;
+    border: solid white 2px;
+    border-radius: 1000px;
+    height: 60vh;
+    width: 60vh;
+    top: 90%;
+    left: 50%;
+    text-align: center;
+    letter-spacing: 3px;
+    transform: translate(-50%, -50%);
+}
+
+.prelude2B5 h1{
+    text-decoration-color: white;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 15px;
+    letter-spacing: 5px;
+}
+
+/* Code for terminal image */
+
+#terminal{
+    background-image: linear-gradient(rgba(0, 0, 0, 0.0), rgba(0, 0, 0, 0.0)), url("Images/AustinStare.jpg");
+    height: 100vh;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+    filter: brightness(100%);
+}
+
+#T-photo1T{
+    z-index: 50;
+    position: absolute;
+    border-top-right-radius: 1000px;
+    border-bottom-right-radius: 1000px;
+    width: 50vw;
+    top: 45%;
+    height: 40vh;
+    color: #07DAFFFF;
+    transform: translate(0%, -50%);
+    background-color: rgba(0, 0, 0, 0.4)
+}
+
+#T-photo1T h1{
+    font-weight: 700;
+    text-indent: 50px;
+    font-size: 350%;
+    letter-spacing: 75%;
+    line-height: 100%;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 25px;
+}
+
+#T-photo1T h2{
+    letter-spacing: 10px;
+    text-indent: 75px;
+    font-weight: 0;
+    font-size: 30px;
+    line-height: 35px;
+}
+
+#T-photo1T h3{
+    font-size: 20px;
+    letter-spacing: 5px;
+    text-indent: 95px;
+    line-height: 45px;
+}
+
+#T-nav1{
+    height: 25vh;
+    width: 25vh;
+    position: absolute;
+    top: 26%;
+    left: 71%;
+    transform: translate(-50%, -50%);
+}
+
+#T-nav2{
+    height: 25vh;
+    width: 25vh;
+    position: absolute;
+    top: 50%;
+    left: 84%;
+    transform: translate(-50%, -50%);
+}
+
+#T-nav3{
+    height: 35vh;
+    width: 35vh;
+    position: absolute;
+    top: 87%;
+    left: 70.5%;
+    transform: translate(-50%, -50%);
+}
+
+#T-text1{
+    opacity: 0%;
+    color: #06DAFFFF;
+    font-size: 200%;
+    text-align: center;
+    transform: translate(-125%, 10%);
+    transition: 0.4s ease;
+    pointer-events: none;
+    font-weight: 900;
+}
+
+#T-text2{
+    opacity: 0%;
+    color: #06DAFFFF;
+    font-size: 200%;
+    text-align: center;
+    transform: translate(-125%, 0%);
+    transition: 0.4s ease;
+    pointer-events: none;
+    line-height: 75px;
+}
+
+#T-text3{
+    opacity: 0%;
+    color: #06DAFFFF;
+    font-size: 200%;
+    text-align: center;
+    transform: translate(-125%, 10%);
+    transition: 0.4s ease;
+    pointer-events: none;
+}
+
+#T-nav3:hover #T-text3,
+#T-nav2:hover #T-text2,
+#T-nav1:hover #T-text1{
+    opacity: 100%;
+}
+
+#T-text1 h1,
+#T-text2 h1,
+#T-text3 h1{
+    font-weight: 900;
+}
+
+
+
+/* Code for Origin image */
+
+.originimage{
+    background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.9)), url("Images/origin_terminal.png");
+    height: 300vh;
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+    filter: brightness(200%);
+    filter: blur(200);
+}
+
+.origintext{
+    position: absolute;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5));
+    top: 15%;
+    left: 50%;
+    height: 10%;
+    width: 100%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: #07DAFFFF;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 50px;
+    letter-spacing: 50px;
+    padding: 0;
+    margin: 0;
+    line-height: 0px;
+}
+
+
+.O-image3,
+.O-image2,
+.O-image1{
+    z-index: 10;
+    position: absolute;
+    height: 35vh;
+    width: 25vw;
+    left: 67%;
+    top: 45%;
+    rotate: 10deg;
+    border: 10px, solid, white;
+    border-bottom-width: 50vh;
+    outline: 5px solid black;
+}
+
+#O-photo3,
+#O-photo2,
+#O-photo1{
+    transform: translate(0px, -21px);
+    position: relative;
+    height: 35vh;
+    background-color: aliceblue;
+    background-image: url("Images/flat_earth.webp");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    transition: 0.4s ease;
+    -webkit-text-stroke: 0.5px #07DAFFFF;
+    color: black;
+    filter: brightness(50%)
+}
+
+.O-photo1text{
+    position: absolute;
+    text-align: center;
+    rotate: 5deg;
+    background-color: rgba(0, 0, 0, 0.7);
+    width: 15vw;
+    color: #07DAFFFF;
+    transform: translate(-225px, -100px);
+    opacity: 0%;
+    transition: .5s ease;
+    pointer-events: none;
+    font-weight: 400;
+}
+
+#O-photo3 h1,
+#O-photo2 h1,
+#O-photo1 h1{
+    transform: translate(10px, -10px);
+    font-weight: 700;
+}
+
+#O-photo3:hover,
+#O-photo2:hover,
+#O-photo1:hover{
+    transform: scale(1.1);
+    z-index: 99;
+}
+
+.O-image2{
+    rotate: -20deg;
+    left: 50%;
+    top: 60%
+}
+
+#O-photo2{
+    background-image: url("Images/lightyear.jpg");
+    background-size: 50%, 50%;
+    filter: brightness(55%);
+}
+
+.O-photo2text{
+    position: absolute;
+    text-align: center;
+    rotate: 25deg;
+    background-color: rgba(0, 0, 0, 0.7);
+    width: 15vw;
+    color: #07DAFFFF;
+    transform: translate(-225px, 0px);
+    opacity: 0%;
+    transition: .5s ease;
+    pointer-events: none;
+    font-weight: 400;
+}
+
+.O-image3{
+    rotate: 25deg;
+    left: 70%;
+    top: 70%
+}
+
+#O-photo3{
+    background-image: url("Images/pancake.jpg");
+    height: 35vh;
+    background-size: cover;
+    background-position: center;
+    filter: brightness(55%);
+}
+
+.O-photo3text{
+    position: absolute;
+    text-align: center;
+    rotate: -25deg;
+    background-color: rgba(0, 0, 0, 0.7);
+    width: 15vw;
+    color: #07DAFFFF;
+    transform: translate(-225px, 0px);
+    opacity: 0%;
+    transition: .5s ease;
+    pointer-events: none;
+    font-weight: 400;
+}
+
+#O-photo1:hover .O-photo1text,
+#O-photo2:hover .O-photo2text,
+#O-photo3:hover .O-photo3text{
+    opacity: 100%;
+}
+
+
+
+
+#O-captions{
+    position: absolute;
+    color: #07DAFFFF;
+    font-size: 110%;
+    font-weight: 0;
+    left: 55%;
+    top: 35%;
+    letter-spacing: 10px;
+    text-shadow:
+        -1px -1px 0 black,
+         1px -1px 0 black,
+        -1px  1px 0 black,
+         1px  1px 0 black;
+    line-height: 30px;
+}
+
+#O-captions h1{
+    text-align: center;
+}
+
+#O-captions h2{
+    text-decoration-color: #07DAFFFF;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 15px;
+    text-align: center;
+}
+
+#O-photo1T{
+    z-index: 50;
+    position: absolute;
+    border-top-right-radius: 1000px;
+    border-bottom-right-radius: 1000px;
+    width: 50vw;
+    top: 50%;
+    height: 40vh;
+    background-color: rgba(0, 0, 0, 0.4);
+    color: #07DAFFFF;
+}
+
+#O-photo1T h1{
+    font-weight: 700;
+    text-indent: 50px;
+    font-size: 350%;
+    letter-spacing: 75%;
+    line-height: 100%;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 25px;
+}
+
+#O-photo1T h2{
+    letter-spacing: 10px;
+    text-indent: 75px;
+    font-weight: 0;
+    font-size: 30px;
+    line-height: 35px;
+}
+
+#O-photo1T h3{
+    font-size: 20px;
+    letter-spacing: 5px;
+    text-indent: 95px;
+    line-height: 45px;
+}
+
+#O-return{
+    position: absolute;
+    left: 50%;
+    top: 92.5%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: #07DAFFFF;
+}
+
+#O-return h1{
+    transition: 0.3s ease;
+    text-decoration: none;
+    color: #07DAFFFF;
+    font-family: "Space Mono";
+}
+
+#O-return h1:hover{
+    transform: scale(1.25);
+    color: #149414;
+}
+
+
+
+/* Code For Laser image */
+
+.laserimage{
+    background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.9)), url("Images/laser_terminal.png");
+    height: 300vh;
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+    filter: brightness(200%);
+    font-weight: 400;
+}
+
+.lasertext{
+    position: absolute;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5));
+    top: 15%;
+    left: 50%;
+    height: 10%;
+    width: 100%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: #07DAFFFF;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 50px;
+    letter-spacing: 50px;
+    padding: 0;
+    margin: 0;
+    line-height: 0px;
+}
+
+
+.L-image3,
+.L-image2,
+.L-image1{
+    z-index: 10;
+    position: absolute;
+    height: 35vh;
+    width: 25vw;
+    left: 67%;
+    top: 45%;
+    rotate: 10deg;
+    border: 10px, solid, white;
+    border-bottom-width: 50vh;
+    outline: 5px solid black;
+}
+
+#L-photo3,
+#L-photo2,
+#L-photo1{
+    transform: translate(0px, -21px);
+    position: relative;
+    height: 35vh;
+    background-color: aliceblue;
+    background-image: url("Images/Laser.png");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    transition: 0.4s ease;
+    -webkit-text-stroke: 0.5px #07DAFFFF;
+    color: black;
+}
+
+.L-photo1text{
+    position: absolute;
+    text-align: center;
+    rotate: -15deg;
+    background-color: rgba(0, 0, 0, 0.7);
+    width: 15vw;
+    color: #07DAFFFF;
+    transform: translate(-225px, -100px);
+    opacity: 0%;
+    transition: .5s ease;
+    pointer-events: none;
+    font-weight: 400;
+}
+
+#L-photo3 h1,
+#L-photo2 h1,
+#L-photo1 h1{
+    transform: translate(10px, -10px);
+    font-weight: 700;
+}
+
+#L-photo3:hover,
+#L-photo2:hover,
+#L-photo1:hover{
+    transform: scale(1.1);
+    z-index: 99;
+}
+
+.L-image2{
+    rotate: -20deg;
+    left: 50%;
+    top: 60%
+}
+
+#L-photo2{
+    background-image: url("Images/CloseLaser2.png");
+    filter: brightness(50%);
+}
+
+.L-photo2text{
+    position: absolute;
+    text-align: center;
+    rotate: 25deg;
+    background-color: rgba(0, 0, 0, 0.7);
+    width: 15vw;
+    color: #07DAFFFF;
+    transform: translate(-225px, 0px);
+    opacity: 0%;
+    transition: .5s ease;
+    pointer-events: none;
+    font-weight: 400;
+}
+
+.L-image3{
+    rotate: 25deg;
+    left: 70%;
+    top: 70%
+}
+
+#L-photo3{
+    background-image: url("Images/AustinStare.jpg");
+    height: 35vh;
+    background-size: 100% 100%;
+    background-position: center;
+    filter: brightness(50%);
+}
+
+.L-photo3text{
+    position: absolute;
+    text-align: center;
+    rotate: -25deg;
+    background-color: rgba(0, 0, 0, 0.7);
+    width: 15vw;
+    color: #07DAFFFF;
+    transform: translate(-225px, 0px);
+    opacity: 0%;
+    transition: .5s ease;
+    pointer-events: none;
+    font-weight: 400;
+}
+
+#L-photo1:hover .L-photo1text,
+#L-photo2:hover .L-photo2text,
+#L-photo3:hover .L-photo3text{
+    opacity: 100%;
+}
+
+
+
+
+#L-captions{
+    position: absolute;
+    color: #07DAFFFF;
+    font-size: 110%;
+    font-weight: 0;
+    left: 55%;
+    top: 35%;
+    letter-spacing: 10px;
+    text-shadow:
+        -1px -1px 0 black,
+         1px -1px 0 black,
+        -1px  1px 0 black,
+         1px  1px 0 black;
+    line-height: 30px;
+}
+
+#L-captions h1{
+    text-align: center;
+}
+
+#L-captions h2{
+    text-decoration-color: #07DAFFFF;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 15px;
+    text-align: center;
+}
+
+#L-photo1T{
+    z-index: 50;
+    position: absolute;
+    border-top-right-radius: 1000px;
+    border-bottom-right-radius: 1000px;
+    width: 50vw;
+    top: 50%;
+    height: 40vh;
+    background-color: rgba(0, 0, 0, 0.4);
+    color: #07DAFFFF;
+}
+
+#L-photo1T h1{
+    font-weight: 700;
+    text-indent: 50px;
+    font-size: 350%;
+    letter-spacing: 75%;
+    line-height: 100%;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 25px;
+}
+
+#L-photo1T h2{
+    letter-spacing: 10px;
+    text-indent: 75px;
+    font-weight: 0;
+    font-size: 30px;
+    line-height: 35px;
+}
+
+#L-photo1T h3{
+    font-size: 20px;
+    letter-spacing: 5px;
+    text-indent: 95px;
+    line-height: 45px;
+}
+
+#L-return{
+    position: absolute;
+    left: 50%;
+    top: 92.5%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: #07DAFFFF;
+}
+
+#L-return h1{
+    transition: 0.3s ease;
+    text-decoration: none;
+    color: #07DAFFFF;
+    font-family: "Space Mono";
+}
+
+#L-return h1:hover{
+    transform: scale(1.25);
+    color: #149414;
+}
+
+/* Aftermath code*/
+
+.aftermath-image{
+    background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.9)), url("Images/aftermath_terminal.png");
+    height: 300vh;
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+    filter: brightness(200%);
+    filter: blur(200);
+}
+
+.aftermath-text{
+    position: absolute;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5));
+    top: 15%;
+    left: 50%;
+    height: 10%;
+    width: 100%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: #07DAFFFF;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 50px;
+    letter-spacing: 50px;
+    padding: 0;
+    margin: 0;
+    line-height: 0px;
+}
+
+
+.a-image3,
+.a-image2,
+.a-image1{
+    z-index: 10;
+    position: absolute;
+    height: 35vh;
+    width: 25vw;
+    left: 67%;
+    top: 45%;
+    rotate: 10deg;
+    border: 10px, solid, white;
+    border-bottom-width: 50vh;
+    outline: 5px solid black;
+}
+
+#a-photo3,
+#a-photo2,
+#a-photo1{
+    transform: translate(0px, -21px);
+    position: relative;
+    height: 35vh;
+    background-color: aliceblue;
+    background-image: url("Images/city2.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    transition: 0.4s ease;
+    -webkit-text-stroke: 0.5px #07DAFFFF;
+    color: black;
+    filter: brightness(50%);
+}
+
+#a-photo1{
+    z-index: 80001;
+}
+
+.a-photo1text{
+    position: absolute;
+    text-align: center;
+    rotate: -15deg;
+    background-color: rgba(0, 0, 0, 0.7);
+    width: 15vw;
+    color: #07DAFFFF;
+    transform: translate(-225px, -100px);
+    opacity: 0%;
+    transition: .5s ease;
+    pointer-events: none;
+    font-weight: 400;
+    z-index: 800000;
+}
+
+#a-photo3 h1,
+#a-photo2 h1,
+#a-photo1 h1{
+    transform: translate(10px, -10px);
+    font-weight: 700;
+}
+
+#a-photo3:hover,
+#a-photo2:hover,
+#a-photo1:hover{
+    transform: scale(1.1);
+    z-index: 99;
+}
+
+.a-image2{
+    rotate: -20deg;
+    left: 50%;
+    top: 60%
+}
+
+#a-photo2{
+    background-image: url("Images/crying.avif");
+    filter: brightness(55%);
+}
+
+.a-photo2text{
+    position: absolute;
+    text-align: center;
+    rotate: 25deg;
+    background-color: rgba(0, 0, 0, 0.7);
+    width: 15vw;
+    color: #07DAFFFF;
+    transform: translate(-225px, 0px);
+    opacity: 0%;
+    transition: .5s ease;
+    pointer-events: none;
+    font-weight: 400;
+}
+
+.a-image3{
+    rotate: 25deg;
+    left: 70%;
+    top: 70%
+}
+
+#a-photo3{
+    background-image: url("Images/Colosseum.jpg");
+    height: 35vh;
+    background-size: cover;
+    background-position: center;
+    filter: brightness(55%);
+}
+
+.a-photo3text{
+    position: absolute;
+    text-align: center;
+    rotate: -25deg;
+    background-color: rgba(0, 0, 0, 0.7);
+    width: 15vw;
+    color: #07DAFFFF;
+    transform: translate(-225px, 0px);
+    opacity: 0%;
+    transition: .5s ease;
+    pointer-events: none;
+    font-weight: 400;
+}
+
+#a-photo1:hover .a-photo1text,
+#a-photo2:hover .a-photo2text,
+#a-photo3:hover .a-photo3text{
+    opacity: 100%;
+}
+
+
+
+
+#a-captions{
+    position: absolute;
+    color: #07DAFFFF;
+    font-size: 110%;
+    font-weight: 0;
+    left: 55%;
+    top: 35%;
+    letter-spacing: 10px;
+    text-shadow:
+        -1px -1px 0 black,
+         1px -1px 0 black,
+        -1px  1px 0 black,
+         1px  1px 0 black;
+    line-height: 30px;
+}
+
+#a-captions h1{
+    text-align: center;
+}
+
+#a-captions h2{
+    text-decoration-color: #07DAFFFF;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 15px;
+    text-align: center;
+}
+
+#a-photo1T{
+    z-index: 50;
+    position: absolute;
+    border-top-right-radius: 1000px;
+    border-bottom-right-radius: 1000px;
+    width: 50vw;
+    top: 50%;
+    height: 40vh;
+    background-color: rgba(0, 0, 0, 0.4);
+    color: #07DAFFFF;
+}
+
+#a-photo1T h1{
+    font-weight: 700;
+    text-indent: 50px;
+    font-size: 350%;
+    letter-spacing: 75%;
+    line-height: 100%;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 25px;
+}
+
+#a-photo1T h2{
+    letter-spacing: 10px;
+    text-indent: 75px;
+    font-weight: 0;
+    font-size: 30px;
+    line-height: 35px;
+}
+
+#a-photo1T h3{
+    font-size: 20px;
+    letter-spacing: 5px;
+    text-indent: 95px;
+    line-height: 45px;
+}
+
+#a-return{
+    position: absolute;
+    left: 50%;
+    top: 92.5%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: #07DAFFFF;
+}
+
+#a-return h1{
+    transition: 0.3s ease;
+    text-decoration: none;
+    color: #07DAFFFF;
+    font-family: "Space Mono";
+}
+
+#a-return h1:hover{
+    transform: scale(1.25);
+    color: #149414;
+}
+
+
+
+/* code for about us page */
+
+.about-image{
+    background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.9)), url("Images/about_us.jpg");
+    height: 300vh;
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 300% 100%;
+    position: relative;
+    filter: brightness(200%);
+    filter: blur(200);
+}
+
+
+.about-text{
+    position: absolute;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5));
+    top: 15%;
+    left: 50%;
+    height: 10%;
+    width: 100%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: #07DAFFFF;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 50px;
+    letter-spacing: 50px;
+    padding: 0;
+    margin: 0;
+    line-height: 0px;
+}
+
+
+.b-image3,
+.b-image2,
+.b-image1{
+    z-index: 10;
+    position: absolute;
+    height: 35vh;
+    width: 25vw;
+    left: 67%;
+    top: 45%;
+    rotate: 10deg;
+    border: 10px, solid, white;
+    border-bottom-width: 50vh;
+    outline: 5px solid black;
+}
+
+#b-photo3,
+#b-photo2,
+#b-photo1{
+    transform: translate(0px, -21px);
+    position: relative;
+    height: 35vh;
+    background-color: aliceblue;
+    background-image: url("Images/employee1.png");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    transition: 0.4s ease;
+    -webkit-text-stroke: 0.5px #07DAFFFF;
+    color: black;
+    filter: brightness(75%);
+}
+
+.b-photo1text{
+    position: absolute;
+    text-align: center;
+    rotate: -15deg;
+    background-color: rgba(0, 0, 0, 0.7);
+    width: 15vw;
+    color: #07DAFFFF;
+    transform: translate(-225px, 0px);
+    opacity: 0%;
+    transition: .5s ease;
+    pointer-events: none;
+    font-weight: 400;
+}
+
+#b-photo3 h1,
+#b-photo2 h1,
+#b-photo1 h1{
+    transform: translate(10px, -10px);
+    font-weight: 700;
+}
+
+#b-photo3:hover,
+#b-photo2:hover,
+#b-photo1:hover{
+    transform: scale(1.1);
+    z-index: 99;
+}
+
+.b-image2{
+    rotate: -20deg;
+    left: 50%;
+    top: 60%
+}
+
+#b-photo2{
+    background-image: url("Images/founder.jpeg");
+    filter: brightness(55%);
+    background-size: cover;
+}
+
+.b-photo2text{
+    position: absolute;
+    text-align: center;
+    rotate: 25deg;
+    background-color: rgba(0, 0, 0, 0.7);
+    width: 15vw;
+    color: #07DAFFFF;
+    transform: translate(-225px, 0px);
+    opacity: 0%;
+    transition: .5s ease;
+    pointer-events: none;
+    font-weight: 400;
+}
+
+.b-image3{
+    rotate: 25deg;
+    left: 70%;
+    top: 70%
+}
+
+#b-photo3{
+    background-image: url("Images/gordon.jpg");
+    height: 35vh;
+    background-size: cover;
+    background-position: center;
+    filter: brightness(55%);
+}
+
+.b-photo3text{
+    position: absolute;
+    text-align: center;
+    rotate: -25deg;
+    background-color: rgba(0, 0, 0, 0.7);
+    width: 15vw;
+    color: #07DAFFFF;
+    transform: translate(-225px, 0px);
+    opacity: 0%;
+    transition: .5s ease;
+    pointer-events: none;
+    font-weight: 400;
+}
+
+#b-photo1:hover .b-photo1text,
+#b-photo2:hover .b-photo2text,
+#b-photo3:hover .b-photo3text{
+    opacity: 100%;
+}
+
+
+
+
+#b-captions{
+    position: absolute;
+    color: #07DAFFFF;
+    font-size: 110%;
+    font-weight: 0;
+    left: 55%;
+    top: 35%;
+    letter-spacing: 10px;
+    text-shadow:
+        -1px -1px 0 black,
+         1px -1px 0 black,
+        -1px  1px 0 black,
+         1px  1px 0 black;
+    line-height: 30px;
+}
+
+#b-captions h1{
+    text-align: center;
+}
+
+#b-captions h2{
+    text-decoration-color: #07DAFFFF;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 15px;
+    text-align: center;
+}
+
+#b-photo1T{
+    z-index: 50;
+    position: absolute;
+    border-top-right-radius: 1000px;
+    border-bottom-right-radius: 1000px;
+    width: 50vw;
+    top: 50%;
+    height: 40vh;
+    background-color: rgba(0, 0, 0, 0.4);
+    color: #07DAFFFF;
+}
+
+#b-photo1T h1{
+    font-weight: 700;
+    text-indent: 50px;
+    font-size: 350%;
+    letter-spacing: 75%;
+    line-height: 100%;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 25px;
+}
+
+#b-photo1T h2{
+    letter-spacing: 10px;
+    text-indent: 75px;
+    font-weight: 0;
+    font-size: 30px;
+    line-height: 35px;
+}
+
+#b-photo1T h3{
+    font-size: 20px;
+    letter-spacing: 5px;
+    text-indent: 95px;
+    line-height: 45px;
+}
+
+/* austin lawww */
+
+.Aaserimage{
+    background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.9)), url("Images/AustinStare.jpg");
+    height: 300vh;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 100%, 100%;
+    position: relative;
+    filter: brightness(200%);
+    font-weight: 400;
+}
+
+.Aasertext{
+    position: absolute;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5));
+    top: 15%;
+    left: 50%;
+    height: 10%;
+    width: 100%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: #07DAFFFF;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 50px;
+    letter-spacing: 50px;
+    padding: 0;
+    margin: 0;
+    line-height: 0px;
+}
